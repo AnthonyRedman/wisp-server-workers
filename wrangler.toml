@@ -3,7 +3,7 @@ main = "build/worker/shim.mjs"
 compatibility_date = "2023-12-01"
 
 [build]
-command = "cargo install -q worker-build@^0.1 && worker-build --release"
+command = "cargo install -q worker-build@^0.1 wasm-bindgen-cli@0.2.100 && worker-build --release"
 
 [env.dev]
-build = { command = "cargo install -q worker-build@^0.1 && worker-build --dev" }
+build = { command = "cargo install -q worker-build@^0.1 wasm-bindgen-cli@0.2.100 && worker-build --dev" }
